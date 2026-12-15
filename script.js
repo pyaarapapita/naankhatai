@@ -1046,8 +1046,9 @@ const musicController = new MusicController();
 
 // Global Desktop Keyboard Shortcut (Spacebar Play/Pause)
 window.addEventListener("keydown", (e) => {
+  if (entryGate && !entryGate.classList.contains("curtain-hidden")) return;
   const targetTag = e.target ? e.target.tagName.toLowerCase() : "";
-  if (targetTag === "input" || targetTag === "textarea" || e.target?.isContentEditable) {
+  if (targetTag === "input" || targetTag === "textarea" || targetTag === "select" || targetTag === "button" || e.target?.isContentEditable) {
     return;
   }
   if (e.code === "Space" || e.key === " " || e.keyCode === 32) {
@@ -1754,7 +1755,7 @@ class UniverseManager {
 
     // Auto-hide nav bar on card focus / 3D exploration, reveal when mouse reaches top
     window.addEventListener("pointermove", (e) => {
-      if (this.isModalOpen) return;
+      if (this.isModalOpen || e.pointerType === "touch") return;
 
       if (e.clientY < 75) {
         if (this.topConsole) this.topConsole.classList.remove("nav-autohide");
@@ -1775,9 +1776,9 @@ class UniverseManager {
       }
     });
 
-    // Mouse Parallax & Hover Detection
+    // Mouse Parallax & Hover Detection (desktop/mouse only; touch taps open cards directly)
     window.addEventListener("pointermove", (e) => {
-      if (this.isModalOpen) return;
+      if (this.isModalOpen || e.pointerType === "touch") return;
 
       // Subtle 3D Camera Parallax
       this.parallaxMouse.x = (e.clientX / window.innerWidth) * 2 - 1;
@@ -1865,29 +1866,6 @@ class UniverseManager {
       });
     }
 
-    // Chapter Filter Chips
-    const chapterChips = document.querySelectorAll("#chapter-filter-bar .chapter-chip");
-    chapterChips.forEach((chip) => {
-      chip.addEventListener("click", () => {
-        chapterChips.forEach(c => c.classList.remove("active"));
-        chip.classList.add("active");
-        const chapterKey = chip.getAttribute("data-chapter");
-        this.filterChapter(chapterKey);
-      });
-    });
-
-    // Guided Tour Button
-    const tourBtn = document.getElementById("tour-toggle-btn");
-    if (tourBtn) {
-      tourBtn.addEventListener("click", () => this.toggleGuidedTour());
-    }
-
-    // Reset Camera Button
-    const resetBtn = document.getElementById("reset-cam-btn");
-    if (resetBtn) {
-      resetBtn.addEventListener("click", () => this.resetCamera());
-    }
-
     // Lightbox Controls
     const closeBtn = document.getElementById("lightbox-close-btn");
     if (closeBtn) closeBtn.addEventListener("click", () => this.closeMemory());
@@ -1920,6 +1898,7 @@ class UniverseManager {
 
     this.activeCardIndex = index;
     this.isModalOpen = true;
+    if (this.controls) this.controls.enabled = false;
     const card = this.cards[index];
     const memory = card.memory;
 
@@ -1930,6 +1909,8 @@ class UniverseManager {
     this.spawn3DClickBurst(card.group.position);
 
     // Smoothly fly camera to face card with depth
+    gsap.killTweensOf(this.controls.target);
+    gsap.killTweensOf(this.camera.position);
     const groupPos = card.group.position;
     const offsetDir = new THREE.Vector3().subVectors(this.camera.position, groupPos).normalize();
     const targetCamPos = groupPos.clone().add(offsetDir.multiplyScalar(16));
@@ -1997,6 +1978,10 @@ class UniverseManager {
     const lightbox = document.getElementById("memory-lightbox");
     if (lightbox) lightbox.classList.remove("is-open");
     if (this.topConsole) this.topConsole.classList.remove("nav-autohide");
+    const activePanel = document.querySelector(".view-panel.is-active");
+    if (this.controls && !activePanel) {
+      this.controls.enabled = true;
+    }
   }
 
   toggleGuidedTour() {
@@ -2358,13 +2343,11 @@ if (document.readyState === "loading") {
 }
 
 // ============================================================================
-// TOP NAVIGATION TABS (UNIVERSE / LITTLE THINGS / ARCADE / LETTER)
+// TOP NAVIGATION TABS (3D COSMOS / LOVE ARCADE / MY LETTER)
 // ============================================================================
 const navTabs = document.querySelectorAll(".nav-tab-btn");
-const viewLittleThings = document.getElementById("view-little-things");
 const viewArcade = document.getElementById("view-arcade");
 const viewLetter = document.getElementById("view-letter");
-const universeControls = document.getElementById("universe-controls");
 
 navTabs.forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -2373,7 +2356,6 @@ navTabs.forEach((btn) => {
     playSparkleSound();
 
     const target = btn.getAttribute("data-tab");
-    if (viewLittleThings) viewLittleThings.classList.remove("is-active");
     if (viewArcade) viewArcade.classList.remove("is-active");
     if (viewLetter) viewLetter.classList.remove("is-active");
 
@@ -2382,37 +2364,18 @@ navTabs.forEach((btn) => {
       if (universeManager.hoverBox) universeManager.hoverBox.classList.remove("is-visible");
     }
 
-    if (target === "little-things") {
-      if (viewLittleThings) viewLittleThings.classList.add("is-active");
-      if (universeControls) universeControls.classList.add("view-hidden");
-      if (universeManager) universeManager.controls.enabled = false;
-    } else if (target === "arcade") {
+    if (target === "arcade") {
       if (viewArcade) viewArcade.classList.add("is-active");
-      if (universeControls) universeControls.classList.add("view-hidden");
       if (universeManager) universeManager.controls.enabled = false;
       if (window.heartCatchGame) {
         setTimeout(() => window.heartCatchGame.resize(), 50);
       }
     } else if (target === "letter") {
       if (viewLetter) viewLetter.classList.add("is-active");
-      if (universeControls) universeControls.classList.add("view-hidden");
       if (universeManager) universeManager.controls.enabled = false;
     } else {
-      if (universeControls) universeControls.classList.remove("view-hidden");
       if (universeManager) universeManager.controls.enabled = true;
     }
-  });
-});
-
-// Little Things Card Click Interaction
-const thingCards = document.querySelectorAll(".thing-card");
-thingCards.forEach((card) => {
-  card.addEventListener("click", () => {
-    playSparkleSound();
-    gsap.fromTo(card, 
-      { scale: 0.98 }, 
-      { scale: 1.03, duration: 0.25, yoyo: true, repeat: 1, ease: "power2.out" }
-    );
   });
 });
 
@@ -2927,8 +2890,6 @@ function initWishingStar() {
 
 // Initialize Interactive Features on Load
 function initInteractiveFeatures() {
-  initMemorySearch();
-  initLittleThingsRandomizer();
   initWishingStar();
 }
 
