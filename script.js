@@ -133,514 +133,514 @@ const CONFIG = {
 // 100 Curated, grounded romantic memories with chapter mapping
 const MEMORY_DATA = [
   {
-    "title": "Where our story first began",
-    "caption": "The day everything quietly shifted and my world found its favorite person.",
+    "title": "Marigold Rangoli",
+    "caption": "Sitting on the floor in that bright orange saree, carefully placing every petal of the flower rangoli—seeing this photo pop up on my phone felt like getting a front-row seat to your festival morning.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Shy by the Tree",
+    "caption": "Leaning against the tree trunk in your orange saree and yellow blouse, looking down with that soft smile while tucking your hair back. Even miles away, that shy little grin made my whole day.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Rooftop Skies",
+    "caption": "Holding out the pallu of your orange saree under open blue skies and white clouds on the terrace. You looked so radiant up there that I wished I could have been behind the camera.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Yellow Kurti Walk",
+    "caption": "Your sunny yellow printed kurti, flared jeans, and orange platform sandals on a leafy tree-lined path—just a casual snapshot you sent me, yet it instantly felt like my favorite kind of afternoon.",
     "chapter": "early"
   },
   {
-    "title": "The very first conversation",
-    "caption": "We started talking and suddenly hours melted into what felt like five minutes.",
+    "title": "Quiet Park Smile",
+    "caption": "Hands clasped in front of that low brick wall under the green canopy, giving the camera your sweetest, gentlest smile. One of those early photos that made waiting to finally meet you feel worth every second.",
     "chapter": "early"
   },
   {
-    "title": "That instant, effortless spark",
-    "caption": "I remember noticing how natural it felt to just be myself around you.",
+    "title": "Golden Hour Glance",
+    "caption": "A closer frame by the tree, eyes lowered and fingers brushing your hair away from your forehead. Just a quiet moment you shared across the screen that somehow said everything.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Pockets & Sunshine",
+    "caption": "Hands tucked into your pockets under the trees with the biggest, brightest smile in that yellow kurti. Every time you send a candid like this, the distance between us shrinks a little more.",
     "chapter": "early"
   },
   {
-    "title": "The first time your smile caught me off guard",
-    "caption": "You gave that gentle smile and I knew right then you were someone really special.",
+    "title": "Navratri Twirl",
+    "caption": "Spinning in your black-and-red mirror-work chaniya choli and silver bangles on the sunny veranda, caught mid-laugh—the sheer joy in this picture jumped straight through my screen.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Sunlit Chaniya Choli",
+    "caption": "Golden sunlight hitting the cowrie shells and mirror work on your Navratri outfit as you rested a hand behind your head with that warm, effortless smile.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Jhumkas in the Sun",
+    "caption": "Tucking your curls behind your ear to show off those big oxidized jhumkas and your bright red smile. Getting your festive updates from afar is honestly my favorite tradition already.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Alien Pout",
+    "caption": "A close-up indoor selfie covered in tiny green alien stickers and a dramatic pout—proof that your goofy filter-spamming side is just as adorable as your dressed-up photos.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Mint Saree Breeze",
+    "caption": "Out on the open green field in that pastel mint-blue saree and colorful patterned blouse, eyes closed and hands up playfully like you were soaking in the whole breeze.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Between College Dances",
+    "caption": "Caught in a peaceful, eyes-closed pause on the green indoor court in your red-and-black chaniya choli. I loved seeing all the little behind-the-scenes moments from your college event.",
     "chapter": "early"
   },
   {
-    "title": "A nervous glance that meant everything",
-    "caption": "That quiet, unhurried moment where neither of us wanted the conversation to end.",
+    "title": "Fixing the Pleats",
+    "caption": "Looking down to adjust the pleats of your mint-blue saree on the grass—even a simple, unposed moment like this looks like a still from a movie when it lands in our chat.",
     "chapter": "early"
   },
   {
-    "title": "Talking about everything under the sun",
-    "caption": "We talked about the most random things, yet every word felt important.",
+    "title": "Pallu in the Wind",
+    "caption": "Head tilted back laughing while the mint-blue pallu catches the wind behind you across the field. Seeing you this carefree and happy from afar is the best feeling.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Under the Leaves",
+    "caption": "A close-up selfie under the green treetops with your tiny black bindi, silver jhumkas, and mint saree. The kind of photo I end up staring at for way too long after you send it.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Soft Canopy Frame",
+    "caption": "Sunlight filtering through the leaves right above you as you brushed your hair back in that mint saree and patterned blouse—effortless, calm, and completely breathtaking.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Floating Hearts",
+    "caption": "A moody, dreamy selfie with floating pink hearts and hair falling across your face—equal parts chaotic and heart-melting when it popped up on my phone.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Pure Field Joy",
+    "caption": "Another frame of you laughing with your hands up and the mint saree floating in the air—because one photo of that smile in the open field could never be enough.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Pink Aliens & Big Grin",
+    "caption": "Pink alien stickers all over your face, a bright red scarf, and a huge genuine grin looking off to the side—pure unscripted chaos that never fails to make me smile back at my screen.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Golden Saree Glow",
+    "caption": "Crouched beside a dark lounge booth in a shimmering golden-brown saree, looking back over your shoulder with a soft, arresting gaze that made my screen feel like a movie still.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Alien Invasion",
+    "caption": "Indoors with your cheek resting on your hand and a dozen little green alien filters floating across your face—proof that even in silly snapshots, your smile still wins.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Ceiling Fan & Aliens",
+    "caption": "A chaotic low-angle selfie under the yellow room light, tilting your head with that cheeky grin while the green alien filter tried and failed to distract from how cute you looked.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Rooftop Breeze",
+    "caption": "Leaning on the terrace railing in your olive and bright magenta suit with yellow bangles, chin in hand and a huge smile against the overcast sky—an instant favorite in my gallery.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Quiet Terrace Frame",
+    "caption": "Standing tall by the railing with your hands clasped and the town trees behind you, sending me a calm, composed portrait from miles away.",
     "chapter": "early"
   },
   {
-    "title": "The moment I realized you were different",
-    "caption": "I caught myself smiling at my phone like an idiot after saying goodbye.",
+    "title": "Magenta & Olive",
+    "caption": "A gentle tilt of your head by the terrace railing, yellow bangles catching the daylight and that soft half-smile that always makes me pause.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "The Terrace Pout",
+    "caption": "Resting your chin on your hand with a dramatic side-eye pout on the rooftop—you have a whole collection of expressions just to make me laugh from afar.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Alta Heart",
+    "caption": "A close-up under the bright sky showing off your alta-stained fingertips and the little heart on your palm, playfully biting your finger with jhumkas and your gold heart pendant.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Skyline Selfie",
+    "caption": "Arm stretched out for a high-angle terrace selfie, yellow bangles in the foreground and green trees below, smiling straight into the lens for me.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Heart Pendant",
+    "caption": "Just you, a tiny bindi, your gold heart necklace, and a warm, effortless smile against the pale sky—the kind of photo I could look at all day.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Eyes Closed in Orange",
+    "caption": "Leaning against the weathered rooftop wall in your bright orange striped kurta, eyes closed and smiling softly as if soaking in a quiet breeze.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Tangerine Afternoon",
+    "caption": "Hand on your hip by the terrace wall in that vivid orange kurta and stacked bangles, sending me a bright, confident smile on an overcast afternoon.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Green Trees Behind You",
+    "caption": "Another angle of your terrace selfie with the neighborhood rooftops and lush trees behind you, looking right at the camera like you were sharing the view with me.",
     "chapter": "early"
   },
   {
-    "title": "When hours started passing like minutes",
-    "caption": "Looking back, that was the exact moment life got infinitely sweeter.",
+    "title": "Cheeky Glance",
+    "caption": "Leaning on the parapet in your orange kurta with a hand under your chin, looking up with a mischievous grin that came straight through the screen.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Barefoot After Rain",
+    "caption": "Standing barefoot on the rain-slicked rooftop terrace in your orange kurta and beige palazzos, your reflection shimmering in the puddle below.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Corner of the Terrace",
+    "caption": "Tucking your hair back by the rooftop corner with trees and buildings behind you, looking effortless in orange stripes and gold hoops.",
     "chapter": "early"
   },
   {
-    "title": "First day butterflies that never quite left",
-    "caption": "The very first day our paths crossed and we started talking — everything suddenly felt brighter.",
+    "title": "Rain-Wet Reflections",
+    "caption": "Barefoot on the wet terrace after a shower, head tilted with a sweet, easy smile while the grey sky reflected at your feet.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Playful Tilt",
+    "caption": "Tilting your head back with a happy grin on the wet rooftop, hand raised by your shoulder—pure, unfiltered joy sent across the distance.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "On the Blue Staircase",
+    "caption": "Sitting barefoot on the concrete steps beside the ornate blue-and-white railing, eyes closed with a serene, candid smile that feels like poetry.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Soft Rooftop Wave",
+    "caption": "Standing barefoot by the white railing on the wet terrace, hands raised playfully near your face and a gentle smile under the clearing sky.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Rainy Terrace Reflection",
+    "caption": "Barefoot in your bright orange kurta on a rain-soaked terrace, smiling softly while your reflection shimmers in the puddles—a quiet monsoon moment you sent across the miles.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Monsoon Orange",
+    "caption": "Hand on your hip on the wet rooftop, glowing in bright orange against the overcast sky—even on a gray rainy day, your photo brought instant warmth to my screen.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Rooftop Breeze",
+    "caption": "Playful hands up by the white terrace railing with green treetops behind you, caught mid-pose right after the rain cleared.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Tiny Bindi & Bangles",
+    "caption": "A close-up rooftop selfie with silver-and-gold bangles, a tiny bindi, and damp curls tucked behind your ear—the kind of unplanned picture that makes checking my phone the best part of my day.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "After the Shower",
+    "caption": "Standing barefoot on the glistening terrace in your striped orange kurta, sending a gentle wave and a soft smile from your side of the sky.",
     "chapter": "early"
   },
   {
-    "title": "Our awkward first inside jokes",
-    "caption": "Those first shared glances where words weren't even necessary.",
+    "title": "Riverbank Sunshine",
+    "caption": "Eyes closed, soaking up the sun in a cozy cream sweater above the colorful riverboats—sharing a peaceful afternoon breeze from afar.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Arms Wide Open",
+    "caption": "Throwing your arms open against the clear blue sky with the river and boats behind you, beaming so brightly it felt like you sent a piece of the sunlight itself.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Blurred Fairy Lights",
+    "caption": "A delightfully motion-blurred night shot on a balcony lit with string lights and diyas, laughing in your shimmering icy-blue suit and jhumkas.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "By the Ghat",
+    "caption": "Hands on your hips in your cream knit sweater and jeans, smiling calmly with the riverboats lined up on the shore below.",
     "chapter": "early"
   },
   {
-    "title": "The first shared laugh that felt like home",
-    "caption": "I knew right here that you were going to mean the world to me.",
+    "title": "Prism Glow",
+    "caption": "Rainbow lens flares dancing around your tilted head and peaceful smile by the river—a dreamy golden-hour frame worth saving forever.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Red Railing Day",
+    "caption": "Leaning by the red railing above the water with your hair catching the wind, sending that effortless, bright smile straight through the screen.",
     "chapter": "early"
   },
   {
-    "title": "Realizing I wanted to know everything about you",
-    "caption": "A simple hello that changed the entire direction of my life.",
+    "title": "Scrunched-Nose Grin",
+    "caption": "A sunlit close-up in your cream sweater with your signature scrunched-nose smile—proof that even a quick outdoor selfie can stop me in my tracks.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Lotus Wall",
+    "caption": "Cozy in a green, white, and yellow striped sweater against a painted lotus-leaf wall, sending a sweet, quiet check-in selfie.",
     "chapter": "early"
   },
   {
-    "title": "The playlist swap that started it all",
-    "caption": "Exchanging our favorite songs and realizing our tastes aligned so well.",
+    "title": "Vintage River Laugh",
+    "caption": "Crouching by the red railing with your chin in your hand and a retro film glow around you, caught mid-laugh by the river.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Evening Knit",
+    "caption": "Another warm-toned selfie by the pink lotus mural in your striped sweater, looking right at the camera with that soft, familiar smile.",
     "chapter": "early"
   },
   {
-    "title": "Checking my phone hoping it was your text",
-    "caption": "That nervous flutter in my chest every time your name popped up on my screen.",
+    "title": "Sparkle & Maang Tikka",
+    "caption": "Dressed to the nines in black lace, a sparkling silver choker, and a delicate maang tikka—sharing your event look before heading out.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Cheek Kiss Candid",
+    "caption": "Beaming from ear to ear in your green-and-white sweater as a friend steals a cheek kiss at the edge of the frame—pure, unfiltered joy.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Black Lehenga Swirl",
+    "caption": "A dreamy, grainy hallway shot in a black sequined lehenga with sheer dupatta in hand—giving me a full-length preview of your night-out look.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Elevator Mirror Check",
+    "caption": "A quick elevator mirror selfie in your glittering black choli, silver necklace, and maang tikka amidst the pre-party rush.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Henna & Moonlight",
+    "caption": "Showing off the fresh henna mandala on your palm alongside your maang tikka and silver choker—a close-up detail you made sure I wouldn't miss.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Double Exposure in Black",
+    "caption": "You sent this dreamy prism-blurred shot in your black sparkly lehenga from a hallway, and even through a phone screen it felt like seeing you in two places at once.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Dramatic Hallway Spin",
+    "caption": "Hands up, head tilted back, and vintage film grain—you turned an ordinary corridor into your own little photoshoot just to show me the outfit.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Against the Wall",
+    "caption": "One hand on the wall, the other on your hip in that black lehenga—poised, effortless, and the kind of photo that makes me stare at my phone way too long.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Polaroid Twirl",
+    "caption": "A candid Polaroid-framed glance over your shoulder mid-twirl, laughing in your black lehenga like you couldn't even hold a serious pose for two seconds.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Warm Film Glow",
+    "caption": "Under a dusty vintage filter, smiling with one hand in your hair—brightening up my whole screen from miles away.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Three Frames of You",
+    "caption": "A three-shot film strip in your black lehenga, each frame catching a slightly different angle of the same effortless grace you share with me.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Golden Hour & Red Knit",
+    "caption": "Sunlight cutting across your face in a red cardigan and a tiny gold heart necklace—a quiet afternoon selfie that felt like warmth sent straight through the screen.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Festive Family Selfie",
+    "caption": "Dressed up at a family celebration, you snapped this sweet close-up with your mom—letting me into a little piece of your world from afar.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Rainbow Prism",
+    "caption": "Rainbow light framing the edges while you beam in your black lehenga—proof that you don't even need a fancy backdrop to steal the whole frame.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Shy Smile by the Teal Doors",
+    "caption": "In an off-shoulder blue striped shirt outside a café, hands tucked under your chin—you sent this looking way too cute for my heart to handle.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Soft Side Glance",
+    "caption": "Caught looking off to the side against a pink ribbed mirror wall, with your wavy hair over one shoulder and the gentlest smile.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Leaning on the Railing",
+    "caption": "Chin resting in your hands over a wooden café railing, warm lights behind you—the exact kind of candid update that makes me wish I were across the table.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Peace Sign & Scrunched Nose",
+    "caption": "Throwing up a peace sign with a playful scrunched-nose grin outside the teal café doors—pure unfiltered energy in one frame.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Tucking Your Hair Back",
+    "caption": "Mid-motion tucking your curls behind your ear in that blue striped shirt, looking right at the lens with a soft, knowing smile.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Eyes Crinkled Shut",
+    "caption": "Smiling so hard your eyes closed, mid-wave in front of the café windows—sending a little wave across the distance.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Café Doorway Pose",
+    "caption": "Hands on your waist, calm and glowing in the café light—another photo from your day out that immediately became one of my favorites.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Arms Crossed, Soft Look",
+    "caption": "Standing casually by the teal glass doors with your arms folded and that quiet, warm look you only give the camera when you're smiling for me.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Caught Giggling",
+    "caption": "Both hands covering your mouth mid-laugh, eyes sparkling above your sleeves—I can practically hear the giggle just looking at it.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Sunlit Hair Flip",
+    "caption": "Running a hand through your hair with a radiant, carefree smile outside the café—effortlessly brightening up my entire day from miles away.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Head Tilt in Pink Light",
+    "caption": "A tilted-head smile against the pink mirror wall, arms crossed and eyes warm—saving the sweetest expression for last.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Blue Stripes & Green Doors",
+    "caption": "Standing in front of those emerald-green arched doors in your striped off-shoulder top, sending me a quiet little smile from miles away.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "That Slight Head Tilt",
+    "caption": "The same green café doors, just with your head tilted and that soft, knowing smile that makes my whole screen feel warmer.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Chin in Your Hands",
+    "caption": "Leaning over the wooden railing with your chin resting in your hands, looking straight through the lens as if you were waiting for me to answer.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Low-Angle Gremlin",
+    "caption": "A close-up, tongue-out selfie with messy backlit hair—the kind of unfiltered chaos you send just to make me laugh mid-day.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "Caught in the Moment",
+    "caption": "Eyes closed, hand brushing through your hair beside that vintage brass lantern—effortlessly cinematic even in a random photo you texted me.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Blurred Café Laughter",
+    "caption": "Motion-blurred and mid-laugh under the bright café lights; I couldn't hear the joke from here, but seeing you this happy was enough.",
+    "chapter": "chaos"
+  },
+  {
+    "title": "By the Railing",
+    "caption": "Hands clasped under your chin against the wrought-iron railing and mustard booths—saving this one just for the way your eyes light up.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Tucking Your Hair Back",
+    "caption": "Brushing your curls behind one gold earring in front of the green doors, looking right at the camera like you knew I'd stare.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Poised in Denim",
+    "caption": "Hands at your pockets in that blue striped shirt and light-wash jeans—every time you dress up and send a photo, distance feels unfair.",
     "chapter": "early"
   },
   {
-    "title": "The sweet beginning of us",
-    "caption": "The quiet start to our journey together.",
+    "title": "Under the Warm Lamp",
+    "caption": "Standing beneath the glowing pendant light and brass sconce, arms crossed with the gentlest smile waiting in my notifications.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Gold Leaf & Glances",
+    "caption": "Sitting on the cream couch beneath the glowing gold-leaf arch, looking off to the side with a soft smile I wish I could see up close.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Quiet Profile",
+    "caption": "Leaning back on one hand against the cream sofa, caught in a calm, daydreamy glance away from the camera.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Beneath the Arch",
+    "caption": "Relaxed on the couch in front of that tall illuminated arch, sending me one more frame from your evening out.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Softly Framed",
+    "caption": "Head tilted slightly against the warm glow of the arched wall, looking straight at the lens with that effortless grace.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Under the Neem Shade",
+    "caption": "Green leaves overhead, silver jhumkas, a tiny bindi, and your turquoise kurta—fresh afternoon air captured in a selfie for me.",
     "chapter": "early"
   },
   {
-    "title": "When you smiled and my heart did a backflip",
-    "caption": "Your laughter was so pure and genuine — I knew I wanted to hear it every day.",
+    "title": "Turquoise & Sunlight",
+    "caption": "Your bright, direct smile under the green canopy, with oxidized silver earrings catching the daylight.",
+    "chapter": "sweet"
+  },
+  {
+    "title": "Cozy Navy Print",
+    "caption": "Resting your chin on your hand in a navy patterned kurta and gold bangle—a quiet indoor check-in that felt like a hug through the phone.",
     "chapter": "early"
   },
   {
-    "title": "The very first late-night call",
-    "caption": "A quiet 2 AM conversation where hours felt like seconds, and neither of us wanted to hang up.",
-    "chapter": "early"
+    "title": "Almost Royal",
+    "caption": "Black lace, a sparkling necklace, a delicate maang tikka, and the biggest smile framed like a keepsake Polaroid.",
+    "chapter": "sweet"
   },
   {
-    "title": "Finding out how much we had in common",
-    "caption": "Finding out all the little quirks we share that make us click.",
-    "chapter": "early"
+    "title": "Sunbeams & Red Knit",
+    "caption": "Golden-hour stripes falling across your face, a red cardigan over black, and that tiny heart pendant glowing in the afternoon sun.",
+    "chapter": "sweet"
   },
   {
-    "title": "That unspoken connection from day one",
-    "caption": "A spark that felt calm, steady, and so right from the beginning.",
-    "chapter": "early"
-  },
-  {
-    "title": "The moment a friendship turned into something sacred",
-    "caption": "The very first chapter of a story I wouldn't trade for anything in this world.",
-    "chapter": "early"
-  },
-  {
-    "title": "Late-night food debates on call",
-    "caption": "Debating for an hour what snack to order on delivery while laughing together on call.",
-    "chapter": "food"
-  },
-  {
-    "title": "Your face when the food finally arrives",
-    "caption": "That pure, unadulterated joy in your eyes right before your first bite.",
-    "chapter": "food"
-  },
-  {
-    "title": "Stealing the last bite of dessert",
-    "caption": "You claimed you were full, but somehow that last piece magically disappeared.",
-    "chapter": "food"
-  },
-  {
-    "title": "The 45-minute menu debate",
-    "caption": "Going back and forth for an eternity just to order what we always order.",
-    "chapter": "food"
-  },
-  {
-    "title": "Virtual coffee dates across the miles",
-    "caption": "Both of us with our mugs in hand over video call, completely lost in our own little world.",
-    "chapter": "food"
-  },
-  {
-    "title": "Calls that were supposed to be 10 minutes",
-    "caption": "What was supposed to be a quick goodnight call turned into four hours of non-stop talking.",
-    "chapter": "food"
-  },
-  {
-    "title": "Post-midnight ice cream run",
-    "caption": "Late night craving runs in pajamas because life is too short to skip dessert.",
-    "chapter": "food"
-  },
-  {
-    "title": "When we ordered way too much food",
-    "caption": "We convinced ourselves we could finish it all. We definitely couldn't.",
-    "chapter": "food"
-  },
-  {
-    "title": "Sharing one plate and fighting over fries",
-    "caption": "Splitting a meal and pretending I'm mad that you ate all the good pieces.",
-    "chapter": "food"
-  },
-  {
-    "title": "The best tea after a long exhausting day",
-    "caption": "A hot cup of tea, cool breeze, and your voice washing away all the stress.",
-    "chapter": "food"
-  },
-  {
-    "title": "Cooking together and almost burning it",
-    "caption": "The kitchen was a chaotic disaster, but the laughs were totally worth it.",
-    "chapter": "food"
-  },
-  {
-    "title": "Spicy food regrets and endless water glasses",
-    "caption": "You swore it wasn't too spicy, and then we both drank three bottles of water.",
-    "chapter": "food"
-  },
-  {
-    "title": "That hidden food spot we discovered together",
-    "caption": "Finding that tiny hole-in-the-wall spot that instantly became 'our place'.",
-    "chapter": "food"
-  },
-  {
-    "title": "Comfort food on a rainy afternoon",
-    "caption": "Warm comfort food while watching the rain outside — pure bliss.",
-    "chapter": "food"
-  },
-  {
-    "title": "Midnight snack sync at 1 AM",
-    "caption": "Raiding our kitchens at 1 AM together on call looking for something sweet to munch on.",
-    "chapter": "food"
-  },
-  {
-    "title": "Biting into something delicious and doing a little dance",
-    "caption": "Watching you do your happy foodie shimmy is the cutest thing on this planet.",
-    "chapter": "food"
-  },
-  {
-    "title": "Morning calls when we are barely awake",
-    "caption": "Sleepy morning voices, messy hair on camera, and warm smiles before the day begins.",
-    "chapter": "food"
-  },
-  {
-    "title": "The battle over who hangs up first",
-    "caption": "You hang up — No, you hang up — the sweetest, longest debate every single night.",
-    "chapter": "food"
-  },
-  {
-    "title": "Sending each other sweet delivery treats",
-    "caption": "Randomly sending snacks and treats across the distance just to see you smile.",
-    "chapter": "food"
-  },
-  {
-    "title": "When you made me try something new and I actually loved it",
-    "caption": "I only tried it because you insisted, and now I'm completely hooked.",
-    "chapter": "food"
-  },
-  {
-    "title": "Late night noodles and random life talks",
-    "caption": "Slurping noodles at 1:30 AM while solving all the world's problems.",
-    "chapter": "food"
-  },
-  {
-    "title": "Your signature foodie happy face",
-    "caption": "The cutest expression you make when the food exceeds all expectations.",
-    "chapter": "food"
-  },
-  {
-    "title": "Dessert before dinner because why not",
-    "caption": "Breaking every rule of balanced nutrition because you wanted waffles.",
-    "chapter": "food"
-  },
-  {
-    "title": "Sharing food photos and recipes",
-    "caption": "Sending snaps of what we made and rating each other culinary creations across miles.",
-    "chapter": "food"
-  },
-  {
-    "title": "Everything is better when we share it",
-    "caption": "No matter how simple the meal, talking to you while eating makes it ten times better.",
-    "chapter": "food"
-  },
-  {
-    "title": "Taking the longest detour possible",
-    "caption": "Missing our turn three times because we were too busy talking about life.",
+    "title": "The Nose-Scrunch Smile",
+    "caption": "That playful scrunched-nose grin under the trees in your turquoise kurta—the exact expression that melts me every single time.",
     "chapter": "chaos"
-  },
-  {
-    "title": "Singing completely off-key on voice call",
-    "caption": "Blasting our favorite track through our headphones and screaming every lyric out loud.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "When everything went wrong and we couldn't stop laughing",
-    "caption": "The plan completely fell apart, but it turned into the best day we ever had.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Watching the rain from miles apart",
-    "caption": "Both of us sitting by our windows watching the rain, connected on call with cozy music.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Silly candid faces when no one's looking",
-    "caption": "Catching you making that ridiculous face right before I took the photo.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Getting lost in conversation with zero timeline",
-    "caption": "No agenda, no rush, just our favorite playlist and hours of talking about everything.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "When you misplace your things on video call",
-    "caption": "Searching around your room for ten minutes while I watch and laugh on screen.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Our inside jokes that make zero sense to anyone else",
-    "caption": "Someone saying one word and both of us instantly bursting into giggles.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Attempting a serious photo and failing miserably",
-    "caption": "We tried to look dignified and aesthetic for once, and we lasted about two seconds.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Counting down the days until we finally meet",
-    "caption": "Imagining the moment we finally meet in person and I get to hold your hand for real.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "The chaotic rush to catch our timing",
-    "caption": "Running late as usual, but somehow making the chaos feel like a fun movie.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "The dramatic reactions on video call",
-    "caption": "You jumping when a tiny bug flew past your screen — I will never let you live that down.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Teasing each other till tears rolled down",
-    "caption": "Roasting each other with so much love that our cheeks hurt from smiling.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Messy hair, strong winds, and wide smiles",
-    "caption": "Windswept, exhausted, and happier than anyone has any right to be.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Spontaneous plans that turned into core memories",
-    "caption": "The best days are always the ones we never put on a calendar.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Getting lost and calling it an adventure",
-    "caption": "Realizing we were completely lost and deciding that was even better.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "When you won the argument with that smug grin",
-    "caption": "You gave that little triumphant eyebrow raise and I had to surrender.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Random goofy selfies in the camera roll",
-    "caption": "Finding these candid gems later and remembering how much fun we had.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Staying on call for an extra hour just to say goodnight",
-    "caption": "Whispering into the phone for another hour because neither of us wanted to end the call.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "When we laughed at the exact same moment across the room",
-    "caption": "One glance between us and we both knew exactly what the other was thinking.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Silly clumsy moments on camera",
-    "caption": "Those adorable, unfiltered clumsy moments on call that make you uniquely you.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Our dramatic reenactments of everyday drama",
-    "caption": "Listening to you passionately explain random drama is top-tier entertainment.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Weathering the little storms together",
-    "caption": "No matter how hectic things got, we always found our way back to laughter.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "The hilarious stories we will tell for years",
-    "caption": "These ridiculous moments are the ones I know I will cherish for decades.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Never a dull moment when you're around",
-    "caption": "Life with you is never boring — it's colorful, loud, and full of heart.",
-    "chapter": "chaos"
-  },
-  {
-    "title": "Comfortable silence on call after a long day",
-    "caption": "Both of us studying or relaxing on call with cameras on — no words needed, just you.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "The dream of our very first hug",
-    "caption": "The thought of finally wrapping my arms around you when we meet for the first time.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Watching the city lights at midnight",
-    "caption": "Looking out at the quiet city, grateful beyond words for the person beside me.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "When you fell asleep mid-sentence",
-    "caption": "You insisted you weren't tired, and thirty seconds later you were completely asleep.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Warm tea and quiet afternoon sun",
-    "caption": "Golden sunlight streaming through the window and quiet tea between us.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "That look of pure warmth on screen",
-    "caption": "Catching you smiling at your phone with that gentle, unmistakable warmth that melts me.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "A promise of the sweetest forehead kiss",
-    "caption": "The first thing I will do when I finally see you in person is give you the gentlest forehead kiss.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Checking in on me during a chaotic workday",
-    "caption": "A three-word text during my hardest afternoon that made everything feel manageable.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Sitting side by side watching the sky change colors",
-    "caption": "Watching the sky turn shades of pink and gold, resting in pure tranquility.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Sending photos of every cute dog and cat",
-    "caption": "Your pure excitement whenever you share photos of animals and your heart melts.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Sending you warmth across the cold miles",
-    "caption": "Wishing I could be there to warm up your cold hands, sending all my love until then.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Hearing your voice when I needed it most",
-    "caption": "Rough days instantly lose their weight the second I hear your voice.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "The peace I feel when you are near",
-    "caption": "There is a calmness in your presence that I have never found anywhere else.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Your gentle, thoughtful little surprises",
-    "caption": "The tiny, selfless things you do quietly without asking for any recognition.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Finding our rhythm in everyday life",
-    "caption": "The simple joy of grocery shopping, cooking, or doing chores side by side.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "The quiet safety of being together",
-    "caption": "Knowing that whatever happens outside, I have a home to return to in you.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Falling asleep on call together",
-    "caption": "Hearing your calm breathing on call as you drift off to sleep, feeling closer than ever.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Sharing secrets we never told anyone else",
-    "caption": "Opening up about our fears and dreams, knowing we are safe with each other.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "A calm evening with zero distractions",
-    "caption": "No phones, no rushing, just quiet breathing and gentle conversation.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "The way you believe in me when I doubt myself",
-    "caption": "You see strength in me on the days I struggle to see it in myself.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Our little routine that feels like home",
-    "caption": "The comforting predictability of our good mornings and sleepy goodnights.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Watching you smile when you think nobody is looking",
-    "caption": "Caught off guard, smiling at your own thoughts — my absolute favorite sight.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "The softness in your eyes",
-    "caption": "A gentleness that runs so much deeper than words could ever convey.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Every ordinary day that feels special with you",
-    "caption": "You have this superpower of turning an ordinary weekday into something memorable and bright.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Thank you for being my anchor",
-    "caption": "Whenever life felt overwhelming, you were the calm that pulled me through.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "Growing together through every season",
-    "caption": "Learning, adapting, apologizing, and loving each other better with each passing week.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "The comfort of knowing you're in my corner",
-    "caption": "Having someone who knows the real you and loves you even more for it.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "A love that feels calm, steady, and true",
-    "caption": "Not a fleeting spark, but a warm, steady hearth that never goes cold.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "My favorite view will always be you",
-    "caption": "The world has so many beautiful places, but nothing compares to your smile.",
-    "chapter": "sweet"
-  },
-  {
-    "title": "A hundred memories down, a lifetime more to go",
-    "caption": "This website holds our first 100 memories, but our journey is just getting started.",
-    "chapter": "sweet"
   }
 ];
 
 // Chapter labels mapping
 const CHAPTER_INFO = {
   all: { label: "All Memories", count: 100 },
-  early: { label: "Early Days", count: 20 },
-  food: { label: "Late Nights & Calls", count: 25 },
-  chaos: { label: "Chaos & Laughter", count: 25 },
-  sweet: { label: "Sweet Moments", count: 30 }
+  early: { label: "Early Days", count: 16 },
+  food: { label: "Late Nights & Calls", count: 0 },
+  chaos: { label: "Chaos & Laughter", count: 22 },
+  sweet: { label: "Sweet Moments", count: 62 }
 };
 
 // ============================================================================
